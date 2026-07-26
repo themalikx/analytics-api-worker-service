@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <RootNamespace>ApiTrackingWorker</RootNamespace>
+    <UserSecretsId>api-tracking-worker</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- RabbitMQ consumption + built-in message batching -->
+    <PackageReference Include="MassTransit" Version="8.2.5" />
+    <PackageReference Include="MassTransit.RabbitMQ" Version="8.2.5" />
+
+    <!-- ClickHouse bulk insert (ClickHouseBulkCopy does the batching/columnar write) -->
+    <PackageReference Include="ClickHouse.Client" Version="7.5.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>
