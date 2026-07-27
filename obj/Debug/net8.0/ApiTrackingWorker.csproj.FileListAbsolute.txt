@@ -1,5 +1,0 @@
-D:\extra\api-tracking-worker\api-tracking-worker\obj\Debug\net8.0\ApiTrackingWorker.csproj.AssemblyReference.cache
-D:\extra\api-tracking-worker\api-tracking-worker\obj\Debug\net8.0\ApiTrackingWorker.GeneratedMSBuildEditorConfig.editorconfig
-D:\extra\api-tracking-worker\api-tracking-worker\obj\Debug\net8.0\ApiTrackingWorker.AssemblyInfoInputs.cache
-D:\extra\api-tracking-worker\api-tracking-worker\obj\Debug\net8.0\ApiTrackingWorker.AssemblyInfo.cs
-D:\extra\api-tracking-worker\api-tracking-worker\obj\Debug\net8.0\ApiTrackingWorker.csproj.CoreCompileInputs.cache
