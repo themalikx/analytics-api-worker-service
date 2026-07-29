@@ -10,10 +10,12 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <!-- RabbitMQ consumption + built-in message batching -->
-    <PackageReference Include="MassTransit" Version="8.3.0" />
-    <PackageReference Include="MassTransit.Extensions.DependencyInjection" Version="7.3.1" />
-    <PackageReference Include="MassTransit.RabbitMQ" Version="8.3.0" />
+    <!-- RabbitMQ consumption + built-in message batching.
+         Staying on the 8.x line on purpose: MassTransit 9.x moved to a
+         commercial license. 8.x remains Apache 2.0 and gets security/bug
+         fixes at least through end of 2026 - this is the latest 8.x release. -->
+    <PackageReference Include="MassTransit" Version="8.5.1" />
+    <PackageReference Include="MassTransit.RabbitMQ" Version="8.5.1" />
 
     <!-- ClickHouse bulk insert (ClickHouseBulkCopy does the batching/columnar write) -->
     <PackageReference Include="ClickHouse.Client" Version="7.14.0" />

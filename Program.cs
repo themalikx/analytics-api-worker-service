@@ -42,6 +42,7 @@ builder.ConfigureServices((context, services) =>
                 {
                     b.MessageLimit = 500;
                     b.TimeLimit = TimeSpan.FromSeconds(5);
+                    b.Consumer<ApiHitBatchConsumer, ApiHitEvent>(mtContext);
                 });
             });
         });
