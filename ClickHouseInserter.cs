@@ -57,6 +57,8 @@ public sealed class ClickHouseInserter : IClickHouseInserter
             BatchSize = events.Count
         };
 
+        await bulkCopy.InitAsync();
+
         var rows = events.Select(e => new object[]
         {
             e.StoreId,
